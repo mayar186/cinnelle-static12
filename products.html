@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Cinnelle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="products">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="home.html" class="brand">Cinnelle</a>
+      <div class="nav-links">
+        <a href="home.html" data-nav="home">Home</a>
+        <a href="products.html" data-nav="products">Products</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="cart.html" data-nav="cart">Cart</a>
+      </div>
+      <div class="nav-right">
+        <span class="clock" id="clock"></span>
+        <a href="cart.html" class="cart-btn">🛒 Cart <span class="cart-count" id="cart-count">0</span></a>
+        <a href="#" id="logout-btn" style="font-size:.85rem;color:var(--muted-foreground)">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="section-title">
+      <h2>Our Cinnamon Rolls</h2>
+      <p>Pick your favorite flavor — every roll is baked fresh today</p>
+    </div>
+    <div class="product-grid" id="products-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <span class="brand">Cinnelle</span>
+    Hand-rolled cinnamon comfort, baked fresh every morning.
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
